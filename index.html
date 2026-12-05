@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Estante Aberta — Biblioteca Comunitária e Resenhas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Estante Aberta</a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html" aria-current="page">Início</a></li>
+                    <li><a href="acervo.html">Acervo</a></li>
+                    <li><a href="cronograma.html">Cronograma</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="glossario.html">Glossário</a></li>
+                    <li class="dropdown">
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                    </li>
+                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
+                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
+                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
+                    </ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-texto">
+                <h1>Bem-vindo à Biblioteca Estante Aberta</h1>
+                <p>Um espaço colaborativo para catalogar obras clássicas e contemporâneas, acompanhar metas coletivas da literatura e compartilhar resenhas críticas.</p>
+                <a href="acervo.html" class="btn-primario">Explorar o acervo completo</a>
+            </div>
+            <img src="img/detalhe-decorativo.svg" alt="" width="140" height="140">
+        </section>
+
+        <section>
+            <h2>Destques da semana</h2>
+            <div class="grid-cards">
+                <article class="card-livro">
+                    <div>
+                        <h3>Clube de Leitura Mensal</h3>
+                        <p>Acompanhe o calendário de discussões e verifique a disponibilidade de exemplares para empréstimo gratuito.</p>
+                    </div>
+                    <a href="cronograma.html">Ver tabelas de leituras e prazos</a>
+                </article>
+
+                <article class="card-livro">
+                    <div>
+                        <h3>Carteirinha digital</h3>
+                        <p>Crie seu perfil digital na biblioteca e publique suas próprias avaliações no catálogo.</p>
+                    </div>
+                    <a href="cadastro.html">Preencher formulários de cadastro</a>
+                </article>
+
+                <article class="card-livro">
+                    <div>
+                        <h3>Guia de Termos Literários</h3>
+                        <p>Consulte definições essenciais sobre edições, narrativas e estruturas de obras literárias.</p>
+                    </div>
+                    <a href="glossario.html">Consultar glossário da biblioteca</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Estande Aberta &copy; 2026 - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

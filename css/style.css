@@ -1,0 +1,286 @@
+/* DESIGN SYSTEM */
+:root {
+    --cor-primaria: #1e3a5f;
+    --cor-primaria-hover: #142842;
+    --cor-destaque: #b45309;
+    --cor-fundo: #f8fafc;
+    --cor-superficie: #ffffff;
+    --cor-borda: #cbd5e1;
+    --cor-texto: #0f172a;
+    --cor-texto-suave: #334155;
+    --cor-erro: #b91c1c;
+    --cor-erro-fundo: #fef2f2;
+    --cor-sucesso: #15803d;
+    --cor-sucesso-fundo: #f0fdf4;
+
+    --fonte-titulo: 'Georgia', 'Times New Roman', serif;
+    --fonte-corpo: 'Segoe UI', system-ui, -apple-system, sans-serif;
+
+    --raio-borda: 8px;
+    --sombra-card: 0 4px 12px rgba(15, 23, 42, 0.08);
+    --transicao-padrao: 0.3s ease;
+}
+
+/* BASE */
+*, *::before, *::after {
+ box-sizing: border-box;
+ margin: 0;
+ padding: 0;
+}
+
+body {
+  font-family: var(--fonte-corpo);
+  background-color: var(--cor-fundo);
+  color: var(--cor-texto);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+  width: 100%;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 2rem 1.25rem;
+}
+
+h1, h2, h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--cor-primaria);
+  line-height: 1.25;
+}
+
+h1 {
+  font-size: 2rem;
+  margin-bottom: 1rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 1.75rem 0 0.75rem;
+}
+
+h3 {
+  font-size: 1.15rem;
+  margin-bottom: 0.5rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  color: var(--cor-texto-suave);
+}
+
+a {
+  color: var(--cor-primaria);
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--cor-destaque);
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* HEADER */
+.site-header {
+  background-color: var(--cor-primaria);
+  color: var(--cor-superficie);
+  padding: 1rem 1.25rem;
+}
+
+.header-container {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.logo {
+    font-family: var(--fonte-titulo);
+    font-size: 1.4rem;
+    font-weight: bold;
+    color: var(--cor-superficie);
+    text-decoration: none;
+}
+
+.nav-list {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.nav-list a,
+.dropdown-toggle {
+    color: var(--cor-superficie);
+    text-decoration: none;
+    padding: 0.5rem 0.75rem;
+    border-radius: var(--raio-borda);
+    font-size: 0.95rem;
+    background-color: transparent;
+    border: 1px solid transparent;
+    cursor: pointer;
+    font-family: var(--fonte-corpo);
+    transition: background-color var(--transicao-padrao);
+}
+
+.nav-list a:hover,
+.dropdown-toggle:hover {
+    background-color: var(--cor-primaria-hover);
+}
+
+.nav-list a[aria-current="page"] {
+    background-color: var(--cor-superficie);
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+/* Dropdown controlado via JS */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: calc(100% + 6px);
+    right: 0;
+    min-width: 210px;
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    box-shadow: var(--sombra-card);
+    list-style: none;
+    z-index: 100;
+    padding: 0.5rem 0;
+}
+
+.dropdown-menu.aberto {
+    display: block; /* Exibe o menu quando a classe "aberto" é adicionada via JS */
+}
+
+.dropdown-menu a {
+    display: block;
+    color: var(--cor-texto);
+    border-radius: 0;
+    padding: 0.6rem 1rem;
+}
+
+.dropdown-menu a:hover {
+    background-color: var(--cor-fundo);
+    color: var(--cor-primaria);
+}
+
+/* HERO */
+.hero {
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    padding: 2rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+}
+
+.hero-texto {
+    flex: 1 1 300px;
+}
+
+.btn-primario {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: var(--cor-superficie);
+    padding: 0.75rem 1.25rem;
+    border-radius: var(--raio-borda);
+    text-decoration: none;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color var(--transicao-padrao);
+}
+
+.btn-primario:hover {
+    background-color: var(--cor-primaria-hover);
+    color: var(--cor-superficie);
+}
+
+.grid-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.card-livro {
+    background-color: var(--cor-superficie);
+    border: 1px solid var(--cor-borda);
+    border-radius: var(--raio-borda);
+    padding: 1.25rem;
+    box-shadow: var(--sombra-card);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: transform var(--transicao-padrao), border-color var(--transicao-padrao);
+}
+
+.card-livro:hover {
+    transform: translateY(-4px);
+}
+
+/* Animação acionada por JS via classList */
+@keyframes pulsoDestaque {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.03); }
+    100% { transform: scale(1); }
+}
+
+.card-livro.favoritado {
+    border: 2px solid var(--cor-destaque);
+    background-color: #fffbeb;
+    animation: pulsoDestaque 0.4s ease;
+}
+
+.btn-favoritar {
+    margin-top: 0.75rem;
+    padding: 0.5rem 0.9rem;
+    background-color: var(--cor-fundo);
+    color: var(--cor-primaria);
+    border: 1px solid var(--cor-primaria);
+    border-radius: var(--raio-borda);
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--transicao-padrao), color var(--transicao-padrao);
+}
+
+.card-livro.favoritado .btn-favoritar {
+    background-color: var(--cor-destaque);
+    border-color: var(--cor-destaque);
+    color: var(--cor-superficie);
+}
+
+/* FOOTER */
+.site-footer {
+    background-color: var(--cor-primaria);
+    color: var(--cor-superficie);
+    text-align: center;
+    padding: 1.25rem;
+    margin-top: auto;
+}
+.site-footer p {
+    color: var(--cor-superficie);
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+
