@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acervo - Estante Aberta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Estante Aberta</a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="acervo.html" aria-current="page">Acervo</a></li>
+                    <li><a href="cronograma.html">Cronograma</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="glossario.html">Glossário</a></li>
+                    <li class="dropdown">
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                    </li>
+                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
+                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
+                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
+                    </ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Acervos e Resenhas</h1>
+        <p>Explore nossa galeria de obras catalogadas. Clique em "Salvar para Ler" para destacar os títulos de seu interesse.</p>
+
+        <section>
+            <div class="grid-cards">
+                <article id="literatura-brasileira" class="card-livro">
+                    <div>
+                        <img src="img/capa-dom-casmurro.png" alt="Capa do livro Dom Casmurro de Machado de Assis com ilustração clássica em tons sépia">
+                        <h2>Dom Casmurro</h2>
+                        <p><strong>Autor:</strong> Machado de Assis (1899)</p>
+                        <p>Narrado por Bentinho, o romance investiga memória, ciúmes e ambiguidade no Rio de Janeiro no século XIX.</p>
+                    </div>
+                    <button type="button" class="btn-favoritar">Salvar para Ler</button>
+                </article>
+
+                <article id="distopia" class="card-livro">
+                    <div>
+                        <img src="img/capa-1984.png" alt="Capa do livro 1984 de George Orwell em vermelho e preto com símbolo de vigilância">
+                        <h2>1984</h2>
+                        <p><strong>Autor:</strong> George Orwell (1948)</p>
+                        <p>Uma distopia que retrata um futuro autoritário onde a liberdade é suprimida e a vigilância é constante.</p>
+                    </div>
+                    <button type="button" class="btn-favoritar">Salvar para Ler</button>
+                </article>
+
+                <article id="ficcao-cientifica" class="card-livro">
+                    <div>
+                        <img src="img/capa-duna.png" alt="Capa do livro Duna de Frank Herbert mostrando dunas desérticas sob dois sóis">
+                        <h2>Duna</h2>
+                        <p><strong>Autor:</strong> Frank Herbert (1965)</p>
+                        <p>Uma épica de ficção científica que explora temas de política, religião e ecologia em um universo distante.</p>
+                    </div>
+                    <button type="button" class="btn-favoritar">Salvar para Ler</button>
+                </article>
+
+                <article class="card-livro">
+                    <div>
+                        <img src="img/capa-capitaes.png" alt="Capa do livro Capitães da Areia de Jorge Amado ilustrando o sol sobre o mar de Salvador">
+                        <h2>Capitães da Areia</h2>
+                        <p><strong>Autor:</strong> Jorge Amado (1937)</p>
+                        <p>Uma obra-prima da literatura brasileira que retrata a vida de jovens em uma comunidade costeira no Nordeste.</p>
+                    </div>
+                    <button type="button" class="btn-favoritar">Salvar para Ler</button>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Estande Aberta &copy; 2026 - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
