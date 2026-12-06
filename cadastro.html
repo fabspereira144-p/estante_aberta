@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro de Leitor - Estante Aberta</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Estante Aberta</a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="acervo.html">Acervo</a></li>
+                    <li><a href="cronograma.html">Cronograma</a></li>
+                    <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
+                    <li><a href="glossario.html">Glossário</a></li>
+                    <li class="dropdown">
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                    </li>
+                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
+                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
+                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
+                    </ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Cadastro de Leitor</h1>
+        <p>Preencha o formulário abaixo para se cadastrar como leitor da Estante Aberta.</p>
+
+        <form action="#" method="post" class="form-cadastro" id="form-cadastro-leitor">
+            <fieldset>
+                <legend>Dados Pessoais e Acesso</legend>
+
+                <div class="campo-grupo">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" name="nome" id="nome" placeholder="Ex: Ana Clara Souza" minlength="3" maxlength="80" required>
+                    <span id="erro-nome" class="mensagem-erro"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="email">Email</label>
+                    <input type="email" name="email" id="email" placeholder="Ex: ana.clara@exemplo.com" required>
+                    <span id="erro-email" class="mensagem-erro"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="telefone">Telefone</label>
+                    <input type="tel" name="telefone" id="telefone" placeholder="Ex: (84) 99999-9999" required>
+                    <span id="erro-telefone" class="mensagem-erro"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="senha">Senha</label>
+                    <input type="password" name="senha" id="senha" placeholder="Mínimo 6 caracteres" minlength="6" required>
+                    <span id="erro-senha" class="mensagem-erro"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="confirmar-senha">Confirmar sua senha</label>
+                    <input type="password" name="confirmar-senha" id="confirmar-senha" placeholder="Repita sua senha" minlength="6" required>
+                    <span id="erro-confirmar-senha" class="mensagem-erro"></span>
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Preferências de Leitura</legend>
+
+                <div class="campo-grupo">
+                    <label for="frequencia">Frequência média de leitura</label>
+                    <select name="frequencia" id="frequencia">
+                        <option value="">Selecione uma opção</option>
+                        <option value="baixa">Todos os dias</option>
+                        <option value="media">Algumas vezes por semana</option>
+                        <option value="alta">Um livro por mês</option>
+                    </select>
+                    <span id="erro-frequencia" class="mensagem-erro"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <span>Turno preferido para leitura</span>
+                    <div class="grupo-opcoes">
+                        <label for="turno-manha" class="opcao-inline">
+                            <input type="radio" name="turno-leitura" id="turno-manha" value="manha" required> Manhã
+                        </label>
+                        <label for="turno-tarde" class="opcao-inline">
+                            <input type="radio" name="turno-leitura" id="turno-tarde" value="tarde" required> Tarde
+                        </label>
+                        <label for="turno-noite" class="opcao-inline">
+                            <input type="radio" name="turno-leitura" id="turno-noite" value="noite" required> Noite
+                        </label>
+                    </div>
+                    <span id="erro-turno" class="mensagem-erro"></span>
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="bio">Gêneros e autores favoritos</label>
+                    <textarea id="bio" name="bio" rows="4" placeholder="Conte quais livros você mais gosta de ler..." minlength="10" maxlength="300" required></textarea>
+                    <span id="erro-bio" class="mensagem-erro"></span>
+                 </div>
+
+                <div class="botoes-form">
+                    <button type="submit" class="btn-primario">Concluir cadastro</button>
+                    <button type="reset" class="btn-secundario">Limpar campos</button>
+                </div>
+
+                <div id="mensagem-sucesso" class="mensagem-sucesso"></div>
+            </fieldset>
+        </form>
+    </main>
+
+    <footer class="site-footer">
+        <p>Estande Aberta &copy; 2026 - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
