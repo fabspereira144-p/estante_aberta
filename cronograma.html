@@ -11,7 +11,7 @@
     <header class="site-header">
         <div class="header-container">
             <a href="index.html" class="logo">Estante Aberta</a>
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul class="nav-list">
                     <li><a href="index.html">Início</a></li>
                     <li><a href="acervo.html">Acervo</a></li>
@@ -19,13 +19,15 @@
                     <li><a href="cadastro.html">Cadastro</a></li>
                     <li><a href="glossario.html">Glossário</a></li>
                     <li class="dropdown">
-                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle" >
+                        Gêneros
+                        </button>
+                        <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                            <li><a href="acervo.html">Literatura Brasileira</a></li>
+                            <li><a href="acervo.html">Ficção Científica</a></li>
+                            <li><a href="acervo.html">Distopia e Política</a></li>
+                        </ul>
                     </li>
-                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
-                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
-                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
-                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
-                    </ul>
                 </ul>
             </nav>
         </div>
@@ -35,7 +37,7 @@
         <h1>Cronograma e Disponibilidade</h1>
         <p>Confira a situação atual dos exemplares físicos da biblioteca e as datas dos encontros de debate.</p>
 
-        <section aria-labelledby="titulo-tabela">
+        <section>
             <h2 id="titulo-tabela">Situação do Acervo Físico</h2>
             <div class="tabela-wrapper">
                 <table>
@@ -83,7 +85,7 @@
             </div>
         </section>
 
-        <section aria-labelledby="titulo-ordem-leitura">
+        <section>
             <h2 id="titulo-ordem-leitura">Sequência Recomendada de Leitura</h2>
             <ol>
                 <li>Definir o exemplar na estante comunitária ou reservar pelo cadastro de leitor.</li>
@@ -92,7 +94,7 @@
             </ol>
         </section>
 
-        <section aria-labelledby="titulo-regras-emprestimo">
+        <section>
             <h2 id="titulo-regras-emprestimo">Regras de Empréstimo e Devolução</h2>
             <ul>
                 <li>Prazo padrão de empréstimo de 14 dias corridos, renovável uma vez se não houver fila.</li>
@@ -103,7 +105,7 @@
             </ul>
         </section>
 
-        <section aria-labelledby="titulo-termos-cronograma">
+        <section>
             <h2 id="titulo-termos-cronograma">Termos do Cronograma</h2>
             <dl>
                 <dt>Roda de Debate</dt>

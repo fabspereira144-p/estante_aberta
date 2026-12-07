@@ -412,4 +412,35 @@ textarea:user-invalid,
     font-size: 0.9rem;
 }
 
+/* RESPONSIVIDADE */
+@media (max-width: 640px) {
+  .header-container {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+  }
+
+  .dropdown-menu {
+    position: static;
+    box-shadow: none;
+    margin-top: 0.35rem;
+  }
+
+  .form-cadastro {
+    padding: 1rem;
+  }
+
+  .botoes-form {
+    flex-direction: column;
+  }
+
+  .botoes-form button {
+    width: 100%;
+  }
+}
 

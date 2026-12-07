@@ -10,7 +10,7 @@
     <header class="site-header">
         <div class="header-container">
             <a href="index.html" class="logo">Estante Aberta</a>
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul class="nav-list">
                     <li><a href="index.html">Início</a></li>
                     <li><a href="acervo.html">Acervo</a></li>
@@ -18,13 +18,15 @@
                     <li><a href="cadastro.html" aria-current="page">Cadastro</a></li>
                     <li><a href="glossario.html">Glossário</a></li>
                     <li class="dropdown">
-                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle" >
+                        Gêneros
+                        </button>
+                        <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                            <li><a href="acervo.html">Literatura Brasileira</a></li>
+                            <li><a href="acervo.html">Ficção Científica</a></li>
+                            <li><a href="acervo.html">Distopia e Política</a></li>
+                        </ul>
                     </li>
-                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
-                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
-                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
-                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
-                    </ul>
                 </ul>
             </nav>
         </div>

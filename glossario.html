@@ -11,7 +11,7 @@
     <header class="site-header">
         <div class="header-container">
             <a href="index.html" class="logo">Estante Aberta</a>
-            <nav>
+            <nav aria-label="Navegação principal">
                 <ul class="nav-list">
                     <li><a href="index.html">Início</a></li>
                     <li><a href="acervo.html">Acervo</a></li>
@@ -19,13 +19,15 @@
                     <li><a href="cadastro.html">Cadastro</a></li>
                     <li><a href="glossario.html" aria-current="page">Glossário</a></li>
                     <li class="dropdown">
-                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle" >
+                        Gêneros
+                        </button>
+                        <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                            <li><a href="acervo.html">Literatura Brasileira</a></li>
+                            <li><a href="acervo.html">Ficção Científica</a></li>
+                            <li><a href="acervo.html">Distopia e Política</a></li>
+                        </ul>
                     </li>
-                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
-                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
-                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
-                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
-                    </ul>
                 </ul>
             </nav>
         </div>
@@ -35,7 +37,7 @@
         <h1>Glossário e Fontes de Pesquisa</h1>
         <p>Conceitos fundamentais usados na catalogação das obras e links para bibliotecas digitais públicas.</p>
 
-        <section aria-labelledby="titulo-glossario">
+        <section>
             <h2 id="titulo-glossario">Termos de Catalogação</h2>
             <dl class="glossario-lista">
                 <dt>Domínio Público</dt>
@@ -52,7 +54,7 @@
             </dl>
         </section>
 
-        <section aria-labelledby="titulo-fontes">
+        <section>
             <h2 id="titulo-fontes">Bibliotecas Digitais e Referências</h2>
             <ul>
                 <li>
@@ -70,7 +72,7 @@
             </ul>
         </section>
 
-        <section aria-labelledby="titulo-etapas-pesquisa">
+        <section>
             <h2 id="titulo-etapas-pesquisa">Como Consultar uma Fonte</h2>
             <ol>
                 <li>Localize o título ou autor no catálogo digital escolhido.</li>
