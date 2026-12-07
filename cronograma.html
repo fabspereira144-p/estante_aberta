@@ -1,126 +1,123 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cronograma de Leituras — Estante Aberta</title>
-  <link rel="stylesheet" href="css/style.css">
-  <link rel="stylesheet" href="css/paginas-informativas.css">
-  <script src="js/main.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cronograma de Leituras — Estante Aberta</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/paginas-informativas.css">
 </head>
 <body>
-  <header class="site-header">
-    <div class="header-container">
-      <a href="index.html" class="logo">Estante Aberta</a>
-      <nav aria-label="Navegação principal">
-        <ul class="nav-list">
-          <li><a href="index.html">Início</a></li>
-          <li><a href="acervo.html">Acervo</a></li>
-          <li><a href="cronograma.html" aria-current="page">Cronograma</a></li>
-          <li><a href="cadastro.html">Cadastro</a></li>
-          <li><a href="glossario.html">Glossário</a></li>
-          <li class="dropdown">
-            <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle" aria-expanded="false" aria-controls="menu-dropdown-categorias">
-              Gêneros
-            </button>
-            <ul id="menu-dropdown-categorias" class="dropdown-menu">
-              <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
-              <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
-              <li><a href="acervo.html#distopia">Distopia e Política</a></li>
+    <header class="site-header">
+        <div class="header-container">
+            <a href="index.html" class="logo">Estante Aberta</a>
+            <nav>
+                <ul class="nav-list">
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="acervo.html">Acervo</a></li>
+                    <li><a href="cronograma.html" aria-current="page">Cronograma</a></li>
+                    <li><a href="cadastro.html">Cadastro</a></li>
+                    <li><a href="glossario.html">Glossário</a></li>
+                    <li class="dropdown">
+                        <button type="button" id="btn-dropdown-categorias" class="dropdown-toggle">Gêneros</button>
+                    </li>
+                    <ul id="menu-dropdown-categorias" class="dropdown-menu">
+                        <li><a href="acervo.html#literatura-brasileira">Literatura Brasileira</a></li>
+                        <li><a href="acervo.html#ficcao-cientifica">Ficção Científica</a></li>
+                        <li><a href="acervo.html#distopia">Distopia e Política</a></li>
+                    </ul>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <h1>Cronograma e Disponibilidade</h1>
+        <p>Confira a situação atual dos exemplares físicos da biblioteca e as datas dos encontros de debate.</p>
+
+        <section aria-labelledby="titulo-tabela">
+            <h2 id="titulo-tabela">Situação do Acervo Físico</h2>
+            <div class="tabela-wrapper">
+                <table>
+                    <caption>Controle de Exemplares e Datas de Encontro — Semestre Atual</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Obra</th>
+                            <th scope="col">Autor</th>
+                            <th scope="col">Páginas</th>
+                            <th scope="col">Encontro do Clube</th>
+                            <th scope="col">Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Dom Casmurro</th>
+                            <td>Machado de Assis</td>
+                            <td>256</td>
+                            <td>15 de Outubro</td>
+                            <td>Disponível (3 exemplares)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">1984</th>
+                            <td>George Orwell</td>
+                            <td>328</td>
+                            <td>29 de Outubro</td>
+                            <td>Empréstimo em 14 dias</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Duna</th>
+                            <td>Frank Herbert</td>
+                            <td>688</td>
+                            <td>12 de Novembro</td>
+                            <td>Disponível (2 exemplares)</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Capitães da Areia</th>
+                            <td>Jorge Amado</td>
+                            <td>280</td>
+                            <td>26 de Novembro</td>
+                            <td>Reservado</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section aria-labelledby="titulo-ordem-leitura">
+            <h2 id="titulo-ordem-leitura">Sequência Recomendada de Leitura</h2>
+            <ol>
+                <li>Definir o exemplar na estante comunitária ou reservar pelo cadastro de leitor.</li>
+                <li>Acompanhar os capítulos semanais antes da roda de conversa.</li>
+                <li>Registrar impressões e trechos marcantes para o encontro do clube.</li>
+            </ol>
+        </section>
+
+        <section aria-labelledby="titulo-regras-emprestimo">
+            <h2 id="titulo-regras-emprestimo">Regras de Empréstimo e Devolução</h2>
+            <ul>
+                <li>Prazo padrão de empréstimo de 14 dias corridos, renovável uma vez se não houver fila.</li>
+                <li>Cuidado com a conservação física das páginas e capas durante o transporte.</li>
+                <li>Links de consulta externa abrem em nova aba:
+                    <a href="https://www.dominiopublico.gov.br" target="_blank" rel="noopener noreferrer">Portal Domínio Público</a>.
+                </li>
             </ul>
-          </li>
-        </ul>
-      </nav>
-    </div>
-  </header>
+        </section>
 
-  <main>
-    <h1>Cronograma e Disponibilidade</h1>
-    <p>Confira a situação atual dos exemplares físicos da biblioteca e as datas dos encontros de debate.</p>
+        <section aria-labelledby="titulo-termos-cronograma">
+            <h2 id="titulo-termos-cronograma">Termos do Cronograma</h2>
+            <dl>
+                <dt>Roda de Debate</dt>
+                <dd>Encontro presencial ou híbrido para trocar interpretações sobre a obra do mês.</dd>
+                <dt>Lista de Espera</dt>
+                <dd>Ordem de prioridade quando todos os exemplares físicos estão emprestados no momento.</dd>
+            </dl>
+        </section>
+    </main>
 
-    <section aria-labelledby="titulo-tabela">
-      <h2 id="titulo-tabela">Situação do Acervo Físico</h2>
-      <div class="tabela-wrapper">
-        <table>
-          <caption>Controle de Exemplares e Datas de Encontro — Semestre Atual</caption>
-          <thead>
-            <tr>
-              <th scope="col">Obra</th>
-              <th scope="col">Autor</th>
-              <th scope="col">Páginas</th>
-              <th scope="col">Encontro do Clube</th>
-              <th scope="col">Status</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <th scope="row">Dom Casmurro</th>
-              <td>Machado de Assis</td>
-              <td>256</td>
-              <td>15 de Outubro</td>
-              <td>Disponível (3 exemplares)</td>
-            </tr>
-            <tr>
-              <th scope="row">1984</th>
-              <td>George Orwell</td>
-              <td>328</td>
-              <td>29 de Outubro</td>
-              <td>Empréstimo em 14 dias</td>
-            </tr>
-            <tr>
-              <th scope="row">Duna</th>
-              <td>Frank Herbert</td>
-              <td>688</td>
-              <td>12 de Novembro</td>
-              <td>Disponível (2 exemplares)</td>
-            </tr>
-            <tr>
-              <th scope="row">Capitães da Areia</th>
-              <td>Jorge Amado</td>
-              <td>280</td>
-              <td>26 de Novembro</td>
-              <td>Reservado</td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
+    <footer class="site-footer">
+        <p>Estande Aberta © 2026 - Todos os direitos reservados</p>
+    </footer>
 
-    <section aria-labelledby="titulo-ordem-leitura">
-      <h2 id="titulo-ordem-leitura">Sequência Recomendada de Leitura</h2>
-      <ol>
-        <li>Definir o exemplar na estante comunitária ou reservar pelo cadastro de leitor.</li>
-        <li>Acompanhar os capítulos semanais antes da roda de conversa.</li>
-        <li>Registrar impressões e trechos marcantes para o encontro do clube.</li>
-      </ol>
-    </section>
-
-    <section aria-labelledby="titulo-regras-emprestimo">
-      <h2 id="titulo-regras-emprestimo">Regras de Empréstimo e Devolução</h2>
-      <ul>
-        <li>Prazo padrão de empréstimo de 14 dias corridos, renovável uma vez se não houver fila.</li>
-        <li>Cuidado com a conservação física das páginas e capas durante o transporte.</li>
-        <li>Links de consulta externa abrem em nova aba:
-          <a href="https://www.dominiopublico.gov.br" target="_blank" rel="noopener noreferrer">Portal Domínio Público</a>.
-        </li>
-      </ul>
-    </section>
-
-    <section aria-labelledby="titulo-termos-cronograma">
-      <h2 id="titulo-termos-cronograma">Termos do Cronograma</h2>
-      <dl>
-        <dt>Roda de Debate</dt>
-        <dd>Encontro presencial ou híbrido para trocar interpretações sobre a obra do mês.</dd>
-        <dt>Lista de Espera</dt>
-        <dd>Ordem de prioridade quando todos os exemplares físicos estão emprestados no momento.</dd>
-      </dl>
-    </section>
-  </main>
-
-  <footer class="site-footer">
-    <div class="footer-container">
-      <p>Estante Aberta — Biblioteca Comunitária e Resenhas.</p>
-    </div>
-  </footer>
+    <script src="js/main.js"></script>
 </body>
 </html>
