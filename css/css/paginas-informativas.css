@@ -1,0 +1,136 @@
+/* Espaçamento e estrutura das seções de conteúdo */
+main section {
+  background-color: var(--cor-superficie);
+  border: 1px solid var(--cor-borda);
+  border-radius: var(--raio-borda);
+  box-shadow: var(--sombra-card);
+  padding: 1.5rem;
+  margin-bottom: 1.75rem;
+}
+
+main section h2 {
+  margin-top: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--cor-borda);
+}
+
+/* Tabela de Cronograma */
+.tabela-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1rem;
+  border-radius: var(--raio-borda);
+  border: 1px solid var(--cor-borda);
+}
+
+.tabela-wrapper table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.95rem;
+  background-color: var(--cor-superficie);
+}
+
+.tabela-wrapper caption {
+  padding: 0.85rem 1rem;
+  font-family: var(--fonte-titulo);
+  font-weight: bold;
+  font-size: 1.05rem;
+  color: var(--cor-primaria);
+  background-color: var(--cor-fundo);
+  border-bottom: 1px solid var(--cor-borda);
+  text-align: left;
+}
+
+.tabela-wrapper thead {
+  background-color: var(--cor-primaria);
+  color: var(--cor-superficie);
+}
+
+.tabela-wrapper th,
+.tabela-wrapper td {
+  padding: 0.85rem 1rem;
+  border-bottom: 1px solid var(--cor-borda);
+}
+
+.tabela-wrapper tbody tr:nth-child(even) {
+  background-color: var(--cor-fundo);
+}
+
+.tabela-wrapper tbody tr:hover {
+  background-color: #eef2f6;
+  transition: background-color var(--transicao-padrao);
+}
+
+.tabela-wrapper tbody th[scope="row"] {
+  color: var(--cor-primaria);
+  font-weight: 600;
+}
+
+/* Listas ordenadas e não ordenadas (ol / ul)*/
+main section ol,
+main section ul {
+  margin-top: 0.75rem;
+  padding-left: 1.5rem;
+  color: var(--cor-texto-suave);
+}
+
+main section li {
+  margin-bottom: 0.6rem;
+}
+
+main section li:last-child {
+  margin-bottom: 0;
+}
+
+main section ol li::marker {
+  color: var(--cor-destaque);
+  font-weight: bold;
+}
+
+main section ul li::marker {
+  color: var(--cor-primaria);
+}
+
+/* Lista de definições / Glossario (dl, dt, dd) */
+main section dl,
+.glossario-lista {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.85rem;
+}
+
+main section dt,
+.glossario-lista dt {
+  font-family: var(--fonte-titulo);
+  font-weight: bold;
+  font-size: 1.08rem;
+  color: var(--cor-primaria);
+  background-color: var(--cor-fundo);
+  border-left: 4px solid var(--cor-destaque);
+  padding: 0.5rem 0.85rem;
+  border-radius: 0 var(--raio-borda) 0 0;
+}
+
+main section dd,
+.glossario-lista dd {
+  margin: -0.85rem 0 0.25rem 0;
+  padding: 0.65rem 0.85rem 0.85rem 1.05rem;
+  color: var(--cor-texto-suave);
+  background-color: var(--cor-fundo);
+  border-left: 4px solid var(--cor-borda);
+  border-radius: 0 0 var(--raio-borda) 0;
+}
+
+/* Responsividade */
+@media (max-width: 640px) {
+  main section {
+    padding: 1rem;
+  }
+
+  .tabela-wrapper th,
+  .tabela-wrapper td {
+    padding: 0.65rem 0.75rem;
+    font-size: 0.88rem;
+  }
+}
