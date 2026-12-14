@@ -8,12 +8,6 @@ document.addEventListener('DOMContentLoaded', () => {
             evento.stopPropagation();
             menuDropdown.classList.toggle('aberto');
         });
-
-        document.addEventListener('click', (evento) => {
-            if (!menuDropdown.contains(evento.target) && evento.target !== btnDropdown) {
-                menuDropdown.classList.remove('aberto');
-            }
-        });
     }
 
     //Adiciona um evento de clique a cada botão de favoritar. Quando clicado, ele alterna a classe 'favoritado' no card do livro correspondente e atualiza o texto do botão.
@@ -22,7 +16,6 @@ document.addEventListener('DOMContentLoaded', () => {
     botoesFavoritar.forEach((botao) => {
         botao.addEventListener('click', () => {
             const card = botao.closest('.card-livro');
-            if (!card) return;
 
             const favoritado = card.classList.toggle('favoritado');
             botao.textContent = favoritado ? 'Salvo na Lista de Leitura' : 'Salvar para Ler';
@@ -32,12 +25,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const formCadastro = document.querySelector('#form-cadastro-leitor');
 
     if (formCadastro) {
-        //Desativa a validação nativa do navegador (required, minlength, type="email"),
-        //senão ele bloqueia o envio antes do evento 'submit' e as mensagens abaixo nunca aparecem.
+        //Desativa a validação nativa do navegador (required, minlength, type="email"), senão ele bloqueia o envio antes do evento 'submit' e as mensagens abaixo nunca aparecem.
         formCadastro.noValidate = true;
 
-        //Marca quando o reset é feito pelo próprio código (após cadastro com sucesso),
-        //para não abrir o confirm() nem esconder a mensagem de sucesso.
+        //Marca quando o reset é feito pelo próprio código (após cadastro com sucesso), para não abrir o confirm() nem esconder a mensagem de sucesso.
         let resetAutomatico = false;
 
         //Adiciona um evento de reset ao formulário de cadastro de leitor. Quando o formulário é resetado, exibe uma confirmação antes de limpar os dados.

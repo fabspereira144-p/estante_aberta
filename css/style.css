@@ -249,6 +249,7 @@ img {
     animation: pulsoDestaque 0.4s ease;
 }
 
+/* BOTÃO DE FAVORITAR (Acervo) */
 .btn-favoritar {
     margin-top: 0.75rem;
     padding: 0.5rem 0.9rem;
@@ -362,6 +363,7 @@ textarea:user-invalid,
     min-height: 1.2em;
 }
 
+/* MENSAGEM DE SUCESSO */
 .mensagem-sucesso {
     display: none;
     background-color: var(--cor-sucesso-fundo);
