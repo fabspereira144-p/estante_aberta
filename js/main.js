@@ -4,8 +4,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const menuDropdown = document.querySelector('#menu-dropdown-categorias');
 
     if (btnDropdown && menuDropdown) {
-        btnDropdown.addEventListener('click', (evento) => {
-            evento.stopPropagation();
+        btnDropdown.addEventListener('click', () => {
             menuDropdown.classList.toggle('aberto');
         });
     }
@@ -15,7 +14,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     botoesFavoritar.forEach((botao) => {
         botao.addEventListener('click', () => {
-            const card = botao.closest('.card-livro');
+            const card = botao.closest('.card-livro'); //closest() encontra o elemento pai mais próximo com a classe 'card-livro'.
 
             const favoritado = card.classList.toggle('favoritado');
             botao.textContent = favoritado ? 'Salvo na Lista de Leitura' : 'Salvar para Ler';
@@ -81,7 +80,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 formularioValido = false;
             }
 
-            const telefoneApenasDigitos = inputTelefone.value.trim().replace(/\D/g, '');
+            const telefoneApenasDigitos = inputTelefone.value.trim();
             if (telefoneApenasDigitos.length < 10) {
                 exibirErro(inputTelefone, 'erro-telefone', 'Informe um telefone válido com DDD (mínimo 10 dígitos).');
                 formularioValido = false;

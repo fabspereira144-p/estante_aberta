@@ -150,7 +150,7 @@ img {
 .dropdown-menu {
     display: none;
     position: absolute;
-    top: calc(100% + 6px);
+    top: 100%;
     right: 0;
     min-width: 210px;
     background-color: var(--cor-superficie);
@@ -192,7 +192,7 @@ img {
 }
 
 .hero-texto {
-    flex: 1 1 300px;
+    flex: 1;
 }
 
 .btn-primario {
@@ -333,10 +333,9 @@ textarea:focus {
     outline: none;
 }
 
-input:user-invalid,
-select:user-invalid,
-textarea:user-invalid,
-.campo-invalido {
+input.campo-invalido,
+select.campo-invalido,
+textarea.campo-invalido {
     border-color: var(--cor-erro);
     background-color: var(--cor-erro-fundo);
 }
@@ -355,6 +354,7 @@ textarea:user-invalid,
     font-weight: 400;
 }
 
+/* MENSAGEM DE ERRO */
 .mensagem-erro {
     color: var(--cor-erro);
     font-size: 0.875rem;
